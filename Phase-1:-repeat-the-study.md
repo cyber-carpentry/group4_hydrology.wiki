@@ -11,4 +11,10 @@ I downloaded the "script for processing street flood reports" resource and tried
 * Next error: Unknown db_filename -- this was what I commented out at the beginning
 * I commented out the lines connecting to and writing to the sqlite database
 
-### Part 2:
+### Part 2: run make_dly_obs_tbl.ipynb
+Still on local
+* error: syntax error in " print df.shape"
+* I commented out those lines
+* Next error: unable to open database file
+* went back to first code chunk and changed hard-coded path
+* Next error: at "rain_prev_3_days.plot.box()" ImportError: matplotlib required for plotting
