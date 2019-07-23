@@ -1,0 +1,1 @@
+Open a medium instance on jetstream (Ubuntu 18.04)
