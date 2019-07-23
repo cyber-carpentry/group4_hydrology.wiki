@@ -32,8 +32,9 @@ Still on local
 * might have to do a pip install BeautifulSoup4 in the container
 
 ### combine_geog_env_data.ipynb
-* need to 
-    ''pip install requests
+* need to
+ 
+    pip install requests
 
 ### prepare_flood_locations_table.ipynb
 * pip install matplotlib
