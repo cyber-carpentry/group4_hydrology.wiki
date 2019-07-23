@@ -33,8 +33,13 @@ Still on local
 
 ### combine_geog_env_data.ipynb
 * need to
- 
-     pip install requests
+
+      pip install requests
+      pip install bs4
+      pip install pandas
+      pip install sklearn
 
 ### prepare_flood_locations_table.ipynb
-* pip install matplotlib
+* need to
+
+      pip install matplotlib
