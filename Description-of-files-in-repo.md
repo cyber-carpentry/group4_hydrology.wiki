@@ -1,18 +1,19 @@
 https://github.com/uva-hydroinformatics/flood_data
 
-### .ipynb_checkpoints
+## .ipynb_checkpoints
 
-### db_scripts
+## db_scripts
+make_dly_obs_table.ipynb - creates 'nor_daily_observations.csv'
 
-### gis_scripts
+## gis_scripts
 
-### hr_db_scripts
+## hr_db_scripts
 
-### models
+## models
 
-### norfolk_flood_data
+## norfolk_flood_data
 
-### plots
+## plots
 
 MMPS-125_filt.csv
 
@@ -24,9 +25,9 @@ dts_r.r - reads from a database called floodData.sqlite; does pca, random forest
 
 groundwater.csv - no column names; appears to consist of a date/timestamp and a single value column
 
-modeling_pca.ipynb - imports functions from db_scripts;
+modeling_pca.ipynb - imports functions from db_scripts.get_server_data;
 
-plot_floods_by_date.ipynb
+plot_floods_by_date.ipynb - imports function from db_scripts and hr_db_scripts; get_db_table_as_df
 
 plotting_rain_tide_events.py
 
