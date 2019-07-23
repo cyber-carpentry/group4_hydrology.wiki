@@ -12,6 +12,13 @@ I downloaded the "script for processing street flood reports" resource and tried
 * I commented out the lines connecting to and writing to the sqlite database
 * error: incorrect syntax with print -- changed from 'print d' to print(d)
 
+* In the fourteenth code block, commented out
+
+      # con = sqlite3.connect(db_filename)
+      # cds.to_sql(con=con, name="flood_events", if_exists="replace")
+  
+  The code still ran and produced CSV file flood_events.csv.
+
 ### Part 2: run make_dly_obs_tbl.ipynb
 Still on local
 * error: syntax error in " print df.shape"
@@ -21,6 +28,8 @@ Still on local
 * Next error: at "rain_prev_3_days.plot.box()" ImportError: matplotlib required for plotting
 * Skipped it. Maybe I just can't plot.
 * There are some FutureWarnings, but I'm ignoring them
+
+* Clone hr_db_scripts from https://github.com/UVAdMIST/hr_db_scripts.git and replace old, empty hr_db_scripts from https://github.com/uva-hydroinformatics/flood_data with the UVAdMIST one.  Then the first code block will run.
 
 ### Part 3: run by_event_for_model.ipynb
 * error: no module called matplotlib
