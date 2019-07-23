@@ -33,6 +33,7 @@ Still on local
 * error: cannot connect to database
 * comment it out, I don't think we need it anyway
 * error: in "jqn = flood_df[flood_df['event'].str.contains('Joaquin')]" no object called flood_df
+* idk, I commented it out
 
 ### combine_geog_env_data.ipynb
 * need to
