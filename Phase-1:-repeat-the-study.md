@@ -10,6 +10,7 @@ I downloaded the "script for processing street flood reports" resource and tried
 * replaced STORM input file with newer version from github -- fixed the error!
 * Next error: Unknown db_filename -- this was what I commented out at the beginning
 * I commented out the lines connecting to and writing to the sqlite database
+* error: incorrect syntax with print -- changed from 'print d' to print(d)
 
 ### Part 2: run make_dly_obs_tbl.ipynb
 Still on local
