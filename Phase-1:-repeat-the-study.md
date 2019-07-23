@@ -35,6 +35,7 @@ Still on local
 * comment it out, I don't think we need it anyway
 * error: in "jqn = flood_df[flood_df['event'].str.contains('Joaquin')]" no object called flood_df
 * idk, I commented it out
+* error: file not found. changed "nor_daily_observations" to "nor_daily_observations_standalone.csv" and commented out the line trying to read from the database
 
 ### combine_geog_env_data.ipynb
 * need to
