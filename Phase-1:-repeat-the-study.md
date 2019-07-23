@@ -18,3 +18,5 @@ Still on local
 * Next error: unable to open database file
 * went back to first code chunk and changed hard-coded path
 * Next error: at "rain_prev_3_days.plot.box()" ImportError: matplotlib required for plotting
+* Skipped it. Maybe I just can't plot.
+* There are some FutureWarnings, but I'm ignoring them
