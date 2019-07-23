@@ -34,7 +34,7 @@ Still on local
 ### combine_geog_env_data.ipynb
 * need to
  
-    pip install requests
+     pip install requests
 
 ### prepare_flood_locations_table.ipynb
 * pip install matplotlib
