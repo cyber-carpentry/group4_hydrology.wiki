@@ -20,3 +20,13 @@ Still on local
 * Next error: at "rain_prev_3_days.plot.box()" ImportError: matplotlib required for plotting
 * Skipped it. Maybe I just can't plot.
 * There are some FutureWarnings, but I'm ignoring them
+
+### Part 3: run by_event_for_model.ipynb
+* error: no module called matplotlib
+* commented it out
+* error: no module called focus_intersection
+* commented it out
+* error: no module called db_scripts
+* copied db_scripts and hr_db_scripts from the github repo into my working folder
+* error: no module called bs4 [this is in one of the hr_db_scripts files]
+* might have to do a pip install BeautifulSoup4 in the container
