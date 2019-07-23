@@ -30,6 +30,8 @@ Still on local
 * copied db_scripts and hr_db_scripts from the github repo into my working folder
 * error: no module called bs4 [this is in one of the hr_db_scripts files]
 * might have to do a pip install BeautifulSoup4 in the container
+* error: cannot connect to database
+* the hard-coded db_filename is wrong: I changed it
 
 ### combine_geog_env_data.ipynb
 * need to
