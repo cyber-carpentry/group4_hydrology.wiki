@@ -1,6 +1,14 @@
 First step is to use the HydroShare resources to run the code and repeat the study.
 
+### Part 1: run prepare_flood_events_table.ipynb
 I downloaded the "script for processing street flood reports" resource and tried to run the "prepare_flood_events_table" jupyter notebook on my local machine.
 * error: ModuleNotFound db_scripts.main_db_script 
 * I just commented it out -- maybe we don't need it
-* Next error: file not found 
+* Next error: file not found
+* Changed file name to STORM_data_flooded_streets.csv
+* Next error: in line cds['dt'] = pd.to_datetime(cds['dt']) . TypeError (???)
+* replaced STORM input file with newer version from github -- fixed the error!
+* Next error: Unknown db_filename -- this was what I commented out at the beginning
+* I commented out the lines connecting to and writing to the sqlite database
+
+### Part 2:
